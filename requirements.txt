@@ -1,0 +1,10 @@
+# Runtime deps for the Pi. Install on the Pi, not your laptop.
+# spidev      # SPI access to the MCP3008 (Pi only)
+# mido        # MIDI message construction/sending
+# python-rtmidi   # backend mido uses to open real MIDI ports
+#
+# Left commented so the repo installs cleanly on a laptop for running tests.
+# Uncomment on the Pi once you start wiring milestone one.
+
+# Dev / test (safe to install anywhere):
+pytest

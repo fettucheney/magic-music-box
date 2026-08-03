@@ -1,0 +1,9 @@
+[project]
+name = "magic-music-box"
+version = "0.0.1"
+description = "A Raspberry Pi hardware synthesizer: physical controls -> MIDI -> Pure Data."
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
