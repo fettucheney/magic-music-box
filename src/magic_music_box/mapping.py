@@ -23,12 +23,11 @@ def scale(raw: int, out_min: int, out_max: int,
     Returns:
         Integer in [out_min, out_max].
     """
-    # TODO: implement and clamp to [out_min, out_max].
-    # Watch integer division and off-by-one at the range edges — worth a test.
-    raise NotImplementedError
+    result = (raw - in_min) * (out_max - out_min) / (in_max - in_min) + out_min
+    return int(min(out_max, max(out_min, result)))
+
 
 
 def raw_to_note(raw: int, lowest: int = 48, highest: int = 72) -> int:
     """Map a knob reading to a MIDI note number in [lowest, highest]."""
-    # TODO: likely just a call to scale(). A thin wrapper, but it names intent.
-    raise NotImplementedError
+    return scale(raw, lowest, highest)
